@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fbf7eb"><title>木芥版画室 / Mu Jie Prints</title>
+<style>/*INK*/</style></head><body>
+<main>
+<header>
+ <a href="#top" class="brand" id="top"><svg width="46" height="46" viewBox="0 0 50 50" aria-hidden="true"><g fill="#da4e28" stroke="#da4e28">
+  <ellipse cx="25" cy="25" rx="8" ry="24"/><ellipse cx="25" cy="25" rx="8" ry="24" transform="rotate(45 25 25)"/><ellipse cx="25" cy="25" rx="8" ry="24" transform="rotate(90 25 25)"/><ellipse cx="25" cy="25" rx="8" ry="24" transform="rotate(135 25 25)"/></g><circle cx="25" cy="25" r="8" fill="#fbf7eb"/><circle cx="25" cy="25" r="3" fill="#182f40"/></svg>
+  <span><b data-en="Mu Jie">木芥</b><small>MU JIE PRINTS</small></span>
+ </a>
+ <nav><a href="#works" data-en="Work">版画作品</a><a href="#about" data-en="Studio">关于我</a></nav>
+ <div class="row"><button id="lang">EN</button><button class="primary" id="openBag"><span data-en="My folio">我的选集</span> <span id="total">0/3</span></button></div>
+</header>
+<section class="hero">
+ <div class="copy">
+  <div class="kicker"><i></i><span data-en="PRINTMAKER">独立版画作者</span><span>2024—26</span></div>
+  <h1 data-en="Mu Jie’s">木芥的</h1><h1 class="red" data-en="Print Room">版画室</h1>
+  <p data-en="Three inks, six prints. Take a closer look at a bird in the orange tree, a tram crossing town and the harbour at dusk.">三种油墨，六张版画。我画树梢上的鸟、正午经过的电车，还有傍晚出港的帆船。</p>
+  <div class="heroLinks"><button id="peek" class="under"><span data-en="See the three plates">拆开三层套色</span> ↗</button><a href="#works" data-en="All prints ↓">全部作品 ↓</a></div>
+ </div>
+ <div class="exhibit"><button id="front" aria-label="Citrus Visitor">
+  <span class="tape"></span><span class="picture" id="lead"></span>
+  <span class="caption"><span id="leadTitle"></span><span class="sign">Mu Jie</span></span>
+ </button></div>
+</section>
+<section id="works">
+ <div class="indexTitle"><h2><span data-en="Print index">版画目录</span> <sup id="count"></sup></h2><p class="type">01　/　PORTFOLIO</p></div>
+ <div class="filters"><div id="categories"></div>
+ <div class="selects"><label><span class="sr" data-en="Year">年份</span><select id="year"><option value="0" data-en="Any year">全部年份</option><option>2026</option><option>2025</option><option>2024</option></select></label>
+ <label><span class="sr" data-en="Sort">排序</span><select id="sort"><option value="new" data-en="Newest">最新在前</option><option value="old" data-en="Oldest">最早在前</option></select></label></div>
+ </div>
+ <div class="tiles" id="tiles"></div>
+ <div id="blank" hidden><p data-en="No prints in this series for that year.">这个系列在所选年份没有作品。</p><button class="under" id="clear" data-en="Show all six prints">恢复全部六件</button></div>
+</section>
+<section id="about">
+ <div><p class="type">02　/　STUDIO</p><h2 data-en="At the printing table">在印台旁</h2></div>
+ <p id="bio"></p><div class="stamp"><span>木</span><span>芥</span></div>
+</section>
+<footer><p data-en="Mu Jie is a fictional artist. All six prints were created for this study.">木芥为虚构作者，六幅作品均为本项目创作。</p><a href="#top" data-en="Top ↑">回顶部 ↑</a></footer>
+</main>
+<dialog id="view" aria-labelledby="title">
+ <div class="modalTop"><div class="row"><button id="prev" class="arr" aria-label="Previous">←</button><span id="num"></span><button class="arr" id="next" aria-label="Next">→</button></div>
+ <div class="row"><button id="langView">EN</button><button class="arr close" data-close="view" aria-label="Close">×</button></div></div>
+ <div class="spread">
+  <div class="large"><div class="mount"><div class="picture" id="focusArt"></div></div><div class="capline"><span id="state"></span><span id="paperSize"></span></div></div>
+  <div class="side">
+   <p class="type" id="eyebrow"></p><h2 id="title"></h2><p id="info"></p><p id="story"></p>
+   <div class="subhead"><h3 data-en="Ink plates">套色试印</h3><button id="restore" class="under" data-en="Restore">恢复原版</button></div>
+   <div id="inks"></div><p id="method"></p>
+   <p class="tips" data-en="Toggle an ink or isolate one. Each slider shifts a plate horizontally by up to 12 drawing units. Only original views go in the folio.">点墨色显示或隐藏，单看可分版。滑杆左右错位最多 12 个绘图单位。选集使用原版。</p>
+   <div class="notice" id="note" role="status"></div>
+   <div class="commands"><button id="pick" class="primary"></button><button id="fromView" data-en="Edit folio">整理选集</button></div>
+  </div>
+ </div>
+</dialog>
+<dialog id="bag" aria-labelledby="bagTitle">
+ <div class="modalTop"><h2 id="bagTitle" data-en="My folio">我的选集</h2><div class="row"><button id="langBag">EN</button><button class="arr close" data-close="bag" aria-label="Close">×</button></div></div>
+ <p class="bagText" data-en="Choose up to three prints. Reorder them, then save a self-contained HTML booklet with the original prints in the current language.">最多选三件。排好顺序后，按当前语言保存原版图录，下载的 HTML 文件可以离线阅读。</p>
+ <div id="bagList"></div>
+ <div class="bagActions"><button class="under" data-close="bag" data-en="Keep browsing">继续浏览</button><button id="save" class="primary" data-en="Save booklet ↓">下载图录 ↓</button></div>
+</dialog>
+<div role="status" id="snack" hidden></div>
+<script>/*EDITION*/</script>
+</body></html>
