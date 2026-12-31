@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fbf7eb"><title>木芥版画室 / Mu Jie Prints</title>
+<style>*{box-sizing:border-box}body{--ink:#172e40;--rust:#bf421f;--paper:#fcf8ed;--rule:#b9b8a9;margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 "Trebuchet MS","Microsoft Yahei",system-ui,sans-serif}main{width:min(90%,1280px);margin:auto}body:has(dialog[open]){overflow:hidden}h1,h2,h3,p{margin:0}h1,h2,h3,.sign,.brand b{font-family:Georgia,"Songti SC","SimSun",serif}button,select,a,input{font:inherit;color:inherit}a{text-decoration:none}a:hover{color:var(--rust)}button{cursor:pointer;background:none;border:none;padding:7px 12px;line-height:1.45;min-height:38px;font-weight:650}button:hover:not(:disabled){color:var(--rust)}button:disabled{cursor:default;opacity:.45}button:focus-visible,select:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #2e6da2;outline-offset:3px}.primary{border-radius:40px;background:var(--ink);color:white;padding:11px 19px;font-size:14px}.primary:hover:not(:disabled){background:var(--rust);color:white}.under{padding:5px 0;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:6px;font-weight:650}.row,header,.brand,nav,.heroLinks,.indexTitle,.filters,#categories,.selects,#about,footer,.modalTop,.subhead,.commands,.bagActions,.capline,.bagItem,.tools,.caption,.cardLine,.kicker{display:flex;align-items:center;gap:16px}
+header,.filters,.indexTitle,footer,.modalTop,.subhead,.commands,.bagActions,.capline,.caption,.cardLine{justify-content:space-between}header{padding:21px 0;border-bottom:1.5px solid var(--ink)}.brand{line-height:1;gap:10px}.brand b{font-size:26px;font-weight:900;display:block}.brand small{font:700 10px/1.4 monospace;letter-spacing:.1em}.brand span{display:block}nav{margin-left:auto;margin-right:30px;gap:36px;font-size:15px}#total{margin-left:5px;opacity:.85;letter-spacing:.05em;font-weight:400}#lang,#langView,#langBag{font-size:14px;font-weight:700}
+.hero{display:grid;grid-template-columns:40% 54%;gap:6%;align-items:center;padding:64px 2% 69px}.kicker,.type,.meta,.caption,.capline,#info,.tips,footer{font-family:ui-monospace,Consolas,monospace;font-size:12px;letter-spacing:.065em}.kicker{margin-bottom:26px;gap:14px;font-weight:650}.kicker i{height:11px;width:11px;background:#df5628;border-radius:50%}.kicker span+span{padding-left:15px;border-left:1px solid var(--rule)}h1{font-size:clamp(60px,7.4vw,109px);letter-spacing:-.07em;line-height:1.12;font-weight:800}.red{color:var(--rust)}html[lang=en] h1{font-size:clamp(47px,6.1vw,89px);line-height:1;letter-spacing:-.06em}html[lang=en] .red{white-space:nowrap;font-style:italic;font-weight:500}.copy p{font-size:clamp(15px,1.28vw,18px);max-width:405px;margin:27px 0 20px;line-height:1.8}.heroLinks{gap:28px}.heroLinks a{font-size:14px}.heroLinks .under{color:var(--rust)}.exhibit{padding:3px 4px;position:relative}#front{background:#fffdf5;border:1px solid #e4dfd1;width:100%;display:block;transform:rotate(2.2deg);padding:3.9% 3.9% 2%;box-shadow:1px 2px 2px #34312417,8px 13px 28px #4936171e;transition:transform .24s;position:relative}#front:hover{transform:rotate(1deg)}.tape{position:absolute;top:-2.4%;left:38%;height:8.2%;width:25%;background:repeating-linear-gradient(6deg,#d7c99b95,#d7c99b95 2px,#e9dfc5bb 2px,#e9dfc5bb 5px);transform:rotate(-6deg);z-index:2;opacity:.92}.caption{margin-top:2.3%;padding:0 4px;font-size:12px;font-weight:450}.sign{font-size:20px;font-weight:600;font-style:italic;transform:rotate(-6deg);letter-spacing:-.05em}.picture{display:block;aspect-ratio:4/3;background:#f8edcf;position:relative;overflow:hidden}.picture img,.picture svg{width:100%;height:100%;display:block}.picture:after{content:"";display:block;position:absolute;inset:0;pointer-events:none;background:radial-gradient(#19180832 .55px,transparent .8px) 0 0/3px 3px,radial-gradient(#ffffff61 .45px,transparent .88px) 1px .5px/4px 4px;opacity:.55}
+#works{border-top:1.5px solid var(--ink);padding:28px 0 52px}h2{font-size:clamp(29px,3vw,42px);line-height:1.23;letter-spacing:-.04em}sup{font:500 15px/1 monospace;letter-spacing:0;color:var(--rust)}.indexTitle{align-items:baseline}.type{font-weight:600;color:#58594b}.filters{margin:18px 0 22px;flex-wrap:wrap}.selects{gap:10px}select{background:transparent;border:1px solid var(--rule);padding:8px 12px;font-size:14px;border-radius:6px;min-height:38px;cursor:pointer}#categories{gap:8px;flex-wrap:wrap}#categories button{font-size:14px;border-radius:22px;font-weight:530;padding:8px 16px}#categories button[aria-pressed=true]{color:#fff;background:var(--ink)}.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:33px 24px}.tiles article{min-width:0}.art{display:block;width:100%;padding:0;position:relative}.art img{transition:transform .4s}.art:hover img{transform:scale(1.045)}.cardLine{align-items:flex-start;margin-top:14px;gap:10px}.cardLine>button:first-child{text-align:left;padding:0;line-height:1.35}.cardLine b{font:700 22px/1.34 Georgia,"SimSun",serif}.meta{display:block;margin-top:5px;color:#656150;letter-spacing:0;font-size:12px;font-weight:450}.arr{border-radius:50%;border:1px solid var(--rule);font-size:20px;line-height:1.1;min-width:40px;width:40px;height:40px;min-height:40px;padding:0;display:grid;place-items:center}.arr[aria-pressed=true]{color:white;background:var(--rust);border-color:var(--rust)}.arr:hover:not(:disabled){color:#fff;background:var(--rust);border-color:var(--rust)}
+#blank{padding:50px 0;text-align:center;background:#eee8d7}#about{padding:53px 4%;border-block:1.5px solid var(--ink);justify-content:space-between;gap:5%}#about h2{margin-top:6px;font-size:32px}#bio{max-width:53%;font-family:Georgia,"Songti SC",serif;font-size:19px;line-height:1.9}.stamp{font:700 29px/1.1 "SimSun",serif;display:flex;flex-direction:column;color:var(--rust);border:3px solid;padding:7px 5px;box-shadow:inset 0 0 0 2px var(--paper),inset 0 0 0 3px var(--rust);transform:rotate(6deg)}footer{padding:22px 0 30px;color:#5a594a;letter-spacing:.01em}footer a{flex-shrink:0}
+dialog{padding:22px 28px 28px;width:min(1180px,94%);max-width:94%;max-height:94vh;border:1px solid #837e6d;background:var(--paper);color:var(--ink);overscroll-behavior:contain}dialog::backdrop{background:#172b37c9}#view .modalTop{padding-bottom:17px}#num{font:14px monospace}.spread{display:grid;grid-template-columns:57% minmax(0,1fr);gap:3.8%}.large{align-self:center}.mount{background:#fffdf5;border:1px solid #e7deca;padding:4%;box-shadow:3px 5px 15px #423b2417}.capline{margin-top:15px;color:#605c4b;letter-spacing:0}.side{align-self:center}.side h2{font-size:33px;margin:6px 0}#info{color:#605c4b;letter-spacing:0}#story{font-size:15px;line-height:1.65;margin:12px 0 15px}.subhead{border-top:1px solid var(--rule);padding-top:10px}.subhead .under{font-size:13px}.plate{display:grid;grid-template-columns:1.15fr .6fr 1.1fr 36px;gap:5px;align-items:center;margin:5px 0}.inkName,.solo{padding:3px 4px;font-size:13px;display:flex;justify-content:flex-start;align-items:center;gap:7px;text-align:left;font-weight:570}.inkName i{display:block;min-width:17px;height:17px;border-radius:50%;background:var(--tone);border:1px solid var(--tone)}.inkName[aria-pressed=false]{text-decoration:line-through;opacity:.68}.inkName[aria-pressed=false] i{background:none}.solo{color:#6c4b37;text-decoration:underline;text-underline-offset:4px;justify-content:center}.plate output{text-align:right;font:14px monospace}input{accent-color:var(--tone);width:100%;min-width:0;margin:0}#method{font-size:14px;margin:12px 0 4px}.tips{letter-spacing:0;color:#625e51}.commands{justify-content:flex-start;flex-wrap:wrap;gap:9px}.commands button{font-size:14px}#note{font-size:14px;color:var(--rust);min-height:24px;margin:6px 0}
+#bag{width:min(710px,94%)}#bag h2{font-size:30px}#bag .row{gap:4px}.bagText{margin:13px 0;font-size:15px}.bagItem{border-top:1px solid var(--rule);padding:13px 0}.bagItem img{width:115px;aspect-ratio:4/3}.bagItem .tools{margin-left:auto;gap:6px}.bagItem h3{font-size:18px}.bagActions{padding-top:15px;border-top:1px solid var(--rule)}.empty{padding:24px 0}.tools .arr{width:34px;min-width:34px;height:34px;min-height:34px;font-size:16px}#snack{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);max-width:90%;border-radius:6px;padding:12px 19px;background:#172e40;color:white;font-size:14px;width:max-content;text-align:center}.sr{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}[hidden]{display:none!important}
+@media(max-width:1000px){main{width:92%}.hero{padding:48px 1% 50px;grid-template-columns:42% 53%;gap:5%}.kicker{margin-bottom:18px}.copy p{margin:18px 0 12px}.heroLinks{gap:17px}.tiles{gap:28px 16px}.cardLine b{font-size:19px}.meta{font-size:11px}.spread{grid-template-columns:51% minmax(0,1fr);gap:3%}dialog{padding:18px}.plate{grid-template-columns:1.15fr .68fr .9fr 29px}.plate .inkName,.plate .solo{font-size:12px}}
+@media(max-width:800px){header{padding:14px 0}nav{gap:15px;margin-right:0}.hero{grid-template-columns:45% 51%;gap:4%}.heroLinks{font-size:14px;gap:14px}.heroLinks a{font-size:13px}html[lang=en] h1{font-size:6.7vw}.spread{grid-template-columns:1fr;gap:23px}.large{max-width:510px;margin:auto;width:100%}.modalTop{position:sticky;top:-18px;z-index:5;background:var(--paper);padding-block:10px}dialog{padding-top:8px}.side{max-width:540px;width:100%;margin:auto}.tiles{grid-template-columns:repeat(2,1fr)}.selects{gap:7px}.kicker{gap:8px}.kicker span+span{padding-left:10px}}
+@media(max-width:680px){nav{display:none}.hero{grid-template-columns:1fr;gap:33px;padding:34px 8px 40px}.copy p{max-width:100%;margin:12px 0 8px}.copy h1{display:inline-block;font-size:clamp(43px,12.5vw,63px);letter-spacing:-.04em}.kicker{margin-bottom:14px}html[lang=en] .copy h1{font-size:10vw}html[lang=en] .copy .red{margin-left:8px}.heroLinks{justify-content:space-between}.exhibit{padding:0 4px}.brand svg{width:39px;height:39px}.brand b{font-size:21px}.brand small{font-size:8px}.brand{gap:6px}header{gap:5px}header .row{gap:5px}#lang{padding-inline:6px}.primary{padding:10px 13px;font-size:13px}#categories{gap:4px}#categories button{padding:7px 10px;font-size:13px}.indexTitle .type{font-size:10px}.filters{gap:9px;margin:14px 0}select{font-size:13px}.caption{font-size:10px;letter-spacing:0}.sign{font-size:16px}.tiles{gap:22px 13px}.cardLine{gap:5px;margin-top:8px}.cardLine b{font-size:17px}.cardLine .arr{width:32px;min-width:32px;height:32px;min-height:32px;font-size:16px}.meta{font-size:10px}.stamp{display:none}#about{display:block;padding:29px 0}#bio{max-width:none;margin-top:10px;font-size:16px}footer{font-size:11px;align-items:start}.capline{font-size:11px}.bagItem{gap:10px;flex-wrap:wrap}.bagItem img{width:85px}.bagItem h3{font-size:16px}#view .row{gap:10px}#view .modalTop{padding-bottom:11px}.plate{grid-template-columns:1.5fr .8fr 1.5fr 30px}.tips{font-size:12px}.side h2{font-size:28px}.commands{gap:4px}}
+@media(max-width:450px){#works{padding-top:20px}.tiles{grid-template-columns:1fr;gap:26px}.cardLine b{font-size:20px}.meta{font-size:12px}.cardLine .arr{width:39px;height:39px}.side h2{font-size:25px}.bagItem img{width:72px}.bagItem{gap:7px}.bagItem .tools{width:100%;justify-content:flex-end}.tools .arr{width:39px;height:36px}.plate{grid-template-columns:1.4fr .8fr 1fr 25px;gap:2px}.plate .inkName{padding-inline:0;gap:4px}.bagActions{gap:7px;font-size:14px}#langView{padding-inline:5px}#view .row{gap:6px}#bag h2{font-size:24px}.capline{flex-wrap:wrap;gap:3px}.commands button{font-size:13px;padding-inline:10px}}
+@media(max-width:365px){.brand small{display:none}.primary{padding:9px 10px}#total{margin:0}.kicker{font-size:11px}.copy h1{font-size:12vw}.indexTitle h2{font-size:25px}.arr{min-width:34px;width:34px;height:34px;min-height:34px}.inkName i{min-width:13px;height:13px}#bag,#view{padding-inline:12px}.side .type{font-size:10px}.plate{grid-template-columns:1.65fr .9fr 1fr 24px}#info{font-size:11px}}
+@media(prefers-reduced-motion:reduce){#front,.art img{transition:none}}
+</style></head><body>
+<main>
+<header>
+ <a href="#top" class="brand" id="top"><svg width="46" height="46" viewBox="0 0 50 50" aria-hidden="true"><g fill="#da4e28" stroke="#da4e28">
+  <ellipse cx="25" cy="25" rx="8" ry="24"/><ellipse cx="25" cy="25" rx="8" ry="24" transform="rotate(45 25 25)"/><ellipse cx="25" cy="25" rx="8" ry="24" transform="rotate(90 25 25)"/><ellipse cx="25" cy="25" rx="8" ry="24" transform="rotate(135 25 25)"/></g><circle cx="25" cy="25" r="8" fill="#fbf7eb"/><circle cx="25" cy="25" r="3" fill="#182f40"/></svg>
+  <span><b data-en="Mu Jie">木芥</b><small>MU JIE PRINTS</small></span>
+ </a>
+ <nav><a href="#works" data-en="Work">版画作品</a><a href="#about" data-en="Studio">关于我</a></nav>
+ <div class="row"><button id="lang">EN</button><button class="primary" id="openBag"><span data-en="My folio">我的选集</span> <span id="total">0/3</span></button></div>
+</header>
+<section class="hero">
+ <div class="copy">
+  <div class="kicker"><i></i><span data-en="PRINTMAKER">独立版画作者</span><span>2024—26</span></div>
+  <h1 data-en="Mu Jie’s">木芥的</h1><h1 class="red" data-en="Print Room">版画室</h1>
+  <p data-en="Three inks, six prints. Take a closer look at a bird in the orange tree, a tram crossing town and the harbour at dusk.">三种油墨，六张版画。我画树梢上的鸟、正午经过的电车，还有傍晚出港的帆船。</p>
+  <div class="heroLinks"><button id="peek" class="under"><span data-en="See the three plates">拆开三层套色</span> ↗</button><a href="#works" data-en="All prints ↓">全部作品 ↓</a></div>
+ </div>
+ <div class="exhibit"><button id="front" aria-label="Citrus Visitor">
+  <span class="tape"></span><span class="picture" id="lead"></span>
+  <span class="caption"><span id="leadTitle"></span><span class="sign">Mu Jie</span></span>
+ </button></div>
+</section>
+<section id="works">
+ <div class="indexTitle"><h2><span data-en="Print index">版画目录</span> <sup id="count"></sup></h2><p class="type">01　/　PORTFOLIO</p></div>
+ <div class="filters"><div id="categories"></div>
+ <div class="selects"><label><span class="sr" data-en="Year">年份</span><select id="year"><option value="0" data-en="Any year">全部年份</option><option>2026</option><option>2025</option><option>2024</option></select></label>
+ <label><span class="sr" data-en="Sort">排序</span><select id="sort"><option value="new" data-en="Newest">最新在前</option><option value="old" data-en="Oldest">最早在前</option></select></label></div>
+ </div>
+ <div class="tiles" id="tiles"></div>
+ <div id="blank" hidden><p data-en="No prints in this series for that year.">这个系列在所选年份没有作品。</p><button class="under" id="clear" data-en="Show all six prints">恢复全部六件</button></div>
+</section>
+<section id="about">
+ <div><p class="type">02　/　STUDIO</p><h2 data-en="At the printing table">在印台旁</h2></div>
+ <p id="bio"></p><div class="stamp"><span>木</span><span>芥</span></div>
+</section>
+<footer><p data-en="Mu Jie is a fictional artist. All six prints were created for this study.">木芥为虚构作者，六幅作品均为本项目创作。</p><a href="#top" data-en="Top ↑">回顶部 ↑</a></footer>
+</main>
+<dialog id="view" aria-labelledby="title">
+ <div class="modalTop"><div class="row"><button id="prev" class="arr" aria-label="Previous">←</button><span id="num"></span><button class="arr" id="next" aria-label="Next">→</button></div>
+ <div class="row"><button id="langView">EN</button><button class="arr close" data-close="view" aria-label="Close">×</button></div></div>
+ <div class="spread">
+  <div class="large"><div class="mount"><div class="picture" id="focusArt"></div></div><div class="capline"><span id="state"></span><span id="paperSize"></span></div></div>
+  <div class="side">
+   <p class="type" id="eyebrow"></p><h2 id="title"></h2><p id="info"></p><p id="story"></p>
+   <div class="subhead"><h3 data-en="Ink plates">套色试印</h3><button id="restore" class="under" data-en="Restore">恢复原版</button></div>
+   <div id="inks"></div><p id="method"></p>
+   <p class="tips" data-en="Toggle an ink or isolate one. Each slider shifts a plate horizontally by up to 12 drawing units. Only original views go in the folio.">点墨色显示或隐藏，单看可分版。滑杆左右错位最多 12 个绘图单位。选集使用原版。</p>
+   <div class="notice" id="note" role="status"></div>
+   <div class="commands"><button id="pick" class="primary"></button><button id="fromView" data-en="Edit folio">整理选集</button></div>
+  </div>
+ </div>
+</dialog>
+<dialog id="bag" aria-labelledby="bagTitle">
+ <div class="modalTop"><h2 id="bagTitle" data-en="My folio">我的选集</h2><div class="row"><button id="langBag">EN</button><button class="arr close" data-close="bag" aria-label="Close">×</button></div></div>
+ <p class="bagText" data-en="Choose up to three prints. Reorder them, then save a self-contained HTML booklet with the original prints in the current language.">最多选三件。排好顺序后，按当前语言保存原版图录，下载的 HTML 文件可以离线阅读。</p>
+ <div id="bagList"></div>
+ <div class="bagActions"><button class="under" data-close="bag" data-en="Keep browsing">继续浏览</button><button id="save" class="primary" data-en="Save booklet ↓">下载图录 ↓</button></div>
+</dialog>
+<div role="status" id="snack" hidden></div>
+<script>(function(){
+"use strict";
+function printBlocks(project){
+ 'use strict';
+ // Coordinates are on a shared 800 x 600 registration grid.
+ const paper='#f8edcf',K=project.inks,stack=['','',''];
+ let at=0;const set=i=>at=i,add=s=>stack[at]+=s;
+ const paint=z=>z==='p'?paper:z==='n'?'none':K[z];
+ const path=(d,c=at,edge='n',w=1,o=1)=>add('<path d="'+d+'" fill="'+paint(c)+'" stroke="'+paint(edge)+'" stroke-width="'+w+'" opacity="'+o+'"/>');
+ const line=(d,c=at,w=3,o=1)=>path(d,'n',c,w,o);
+ const box=(x,y,w,h,c=at,r=0)=>add('<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+r+'" fill="'+paint(c)+'"/>');
+ const oval=(x,y,w,h=w,rot=0,c=at)=>add('<ellipse cx="'+x+'" cy="'+y+'" rx="'+w+'" ry="'+h+'" fill="'+paint(c)+'" transform="rotate('+rot+' '+x+' '+y+')"/>');
+ function place(x,y,rot,scale,f){
+  add('<g transform="translate('+x+' '+y+') rotate('+rot+') scale('+scale+')">');f();add('</g>')
+ }
+ function leaf(x,y,angle,s,light='p'){
+  place(x,y,angle,s,()=>{
+   path('M0 0Q26 -73 152 -16Q102 54 0 0Z');
+   line('M6 0Q66 -1 138 -14',light,2.8);
+   for(let i=0;i<4;i++){
+    const a=i*22+24;line('M'+a+' '+(-i*2-2)+'l18 -20M'+a+' '+(-i*2+1)+'l21 13',light,1.7)
+   }
+  })
+ }
+ function citrus(){
+  set(0);
+  for(const [x,y,r] of [[97,135,102],[359,57,70],[704,143,125],[584,453,87],[216,476,108],[812,539,100],[-8,387,52]]){
+   oval(x,y,r,r*.97);
+   for(let i=0;i<10;i++)oval(x-r*.8+(i%3)*9+Math.floor(i/3)*11,y-r*.16+(i%3)*12-Math.floor(i/3)*12,1.8,2.5,26,'p');
+   line('M'+(x+r*.64)+' '+(y-r*.52)+'q'+r*.43+' '+r*.44+' 0 '+r*1.02,'p',2.5,.75)
+  }
+  for(const [x,y] of [[202,225],[476,135],[535,38],[553,308],[265,326],[397,519],[104,541],[306,187]]){
+   place(x,y,10,.76,()=>path('M0 -21Q0 0 16 0Q0 0 0 22Q0 0 -16 0Q0 0 0 -21Z'))
+  }
+  set(1);
+  line('M-36 231Q113 342 194 197T400 -40M-20 634Q132 483 212 329M792 -40Q626 47 554 135M818 404Q696 290 627 227',1,12);
+  for(const v of [[170,224,-102,.9],[207,159,-18,1],[248,72,184,1.05],[372,12,27,1.04],[553,131,142,.68],[607,79,199,.76],[621,72,-26,1.1],[760,28,92,.79],[789,199,138,1.08],[706,303,10,1.07],[772,365,153,1.13],[737,336,-36,.76],[129,471,195,1.18],[165,412,241,.82],[120,484,30,.87],[28,568,-16,.71],[193,364,-151,1.03],[101,278,134,.82],[59,276,204,.74],[372,625,-27,1.12],[461,605,214,.95],[620,607,-56,.87],[657,593,2,.83],[842,508,185,1.06]])leaf(...v);
+  set(2);
+  path('M-26 502C155 394 328 389 589 355Q697 341 846 375L818 393Q683 365 591 377C310 412 186 417 -18 527Z');
+  line('M405 384Q593 355 703 362','p',2.3);line('M534 376Q622 288 632 221M84 454Q193 332 198 251',2,8);
+  for(const v of [[646,296,16,.77],[594,313,-18,.56],[584,369,39,.87],[635,225,-17,.75],[134,386,201,.84],[124,395,-98,.67],[403,610,-91,.72],[790,64,-148,.82],[284,29,154,.72],[38,71,31,.64]])leaf(...v);
+  // Bird silhouette, tapered tail feathers, folded wing and feet.
+  path('M302 182Q340 175 348 206L539 299L675 317L665 328L687 339L657 349L515 342Q379 425 285 349Q233 302 240 255Q233 186 302 182Z');
+  path('M244 228L194 248L245 256Z');
+  line('M286 309L326 390L303 403M320 390L347 394M386 341L400 383L378 393M399 384L421 390',2,7);
+  path('M251 262Q276 239 304 259Q323 271 345 243Q340 300 294 300Q258 293 251 262Z','p');
+  path('M256 300Q300 346 354 284Q415 345 489 346Q359 412 287 345Q268 329 256 300Z','p');
+  path('M353 244Q419 210 568 332Q481 343 421 325Q363 304 353 244Z',2,'p',4);
+  for(let i=0;i<5;i++)line('M'+(371+i*9)+' '+(267+i*9)+'q'+(42+i*2)+' '+(i*6-12)+' '+(98+i*8)+' '+(33-i*2),'p',3.2);
+  line('M554 312L656 328M565 326L654 339','p',2.4);
+  oval(280,225,10,10,0,'p');oval(282,225,6.6);oval(281,223,2,2,0,'p');
+  for(let i=0;i<8;i++)line('M'+(278+i*10)+' '+(315+(i%3)*8)+'l8 10',2,2.4);
+  for(const [x,y] of [[72,74],[324,23],[671,65],[236,397],[611,385]]){
+   place(x,y,15,1,()=>path('M-25 1L-8 -6L-12 -20L0 -8L23 -15L10 -3L26 3L6 5L-3 16L-3 4Z'))
+  }
+ }
+ function tram(){
+  set(0);oval(573,133,92);
+  for(const [x,y,w] of [[-45,212,173],[102,267,150],[238,279,119],[601,250,109],[685,212,176],[490,311,138]]){
+   path('M'+x+' '+y+'l'+w*.45+' -42h'+w*.59+'l-20 44Z');box(x+12,y+15,w*.6,9)
+  }
+  box(250,227,284,264,0,33);box(230,421,333,119,0,17);
+  for(let i=0;i<5;i++)box(263+i*60,406,48,8,'p');
+  set(1);
+  path('M-10 163Q86 112 161 167T307 170L381 209L550 185Q720 124 830 219V357H548V224H240V357H-10Z');
+  box(-1,231,240,120);box(550,231,251,120);
+  for(let i=0;i<6;i++)line('M0 '+(244+i*17)+'H236M554 '+(244+i*17)+'H800','p',3);
+  path('M0 97Q33 55 86 76Q150 -5 195 80Q251 73 267 97ZM374 116Q397 79 437 98Q471 49 506 108Q541 95 556 116Z','p',1,3);
+  box(13,216,112,219,'p');box(708,212,101,233,'p');box(126,272,111,143,'p');box(598,250,107,195,'p');
+  for(const [x,y,w,h] of [[12,217,32,33],[132,269,20,24],[606,260,23,28],[723,223,24,34]]){
+   for(let j=0;j<3;j++)for(let i=0;i<3;i++)box(x+i*(w+9),y+j*(h+18)+8,w,h)
+  }
+  path('M-20 601L218 434L231 489L126 601ZM571 492L568 435L830 601H724ZM177 601L260 527H544L645 601Z');box(241,244,312,166,'p',26);
+  for(let i=0;i<3;i++){box(257+i*96,284,84,101,1,5);line('M'+(270+i*96)+' 363l47 -62','p',5)}
+  set(2);
+  for(const [x,y] of [[45,122],[707,69],[160,181],[599,170]]){
+   line('M'+x+' '+y+'V445',2,8);line('M'+(x-39)+' '+(y+27)+'h83',2,5)
+  }
+  line('M-30 34Q262 218 707 96L850 53M-20 24Q448 266 850 112',2,3);
+  line('M388 220l-62 -39 73 -45 72 45 -60 39M363 135h68',2,5);
+  path('M-5 492L209 393L216 356L250 356L214 447L-8 582ZM800 506L553 388V444L800 570Z');
+  for(const [a,b] of [[217,318],[541,468],[86,288],[697,481]])line('M'+a+' 626L'+b+' 489',2,8);
+  box(253,214,281,28,2,13);box(297,233,195,49,2,7);box(310,243,170,29,'p',4);
+  for(let i=0;i<6;i++)box(323+25*i,251,13+i%2*5,12);
+  for(let i=0;i<3;i++)path('M'+(257+i*96)+' 284h84v101h-84Z','n',2,5);
+  box(221,490,351,31,2,7);box(279,513,237,30,2,5);
+  for(let x of [268,523]){oval(x,455,26);oval(x,455,19,19,0,'p');oval(x,455,9)}
+  for(let i=0;i<5;i++)box(334,433+i*9,128,4);
+  for(let i=0;i<8;i++)box(286+i*30,517,13,20,'p');
+  for(let x of [44,137,654,780]){
+   line('M'+x+' 356v119',2,9);for(let i=-2;i<=2;i++)oval(x+14*i,368-i*i*5,22,41,14*i)
+  }
+ }
+ function water(level,col,pale){
+  path('M-10 '+level+'H810V612H-10Z',col);
+  for(let j=0;j<15;j++)for(let i=0;i<7;i++){
+   const x=i*128-66+(j*43)%100,y=level+7+j*13+j*j*.65;
+   line('M'+x+' '+y+'q25 -8 43 -2t'+(18+((i+j)*19)%62)+' -1',pale,j%3+2)
+  }
+ }
+ function keeper(){
+  set(0);oval(569,116,62);
+  for(let i=0;i<21;i++){let x=25+i*83%752,y=15+(i*67)%223;oval(x,y,2+i%3)}
+  path('M194 181L799 83V233L194 207Z',0,'p',5);box(162,151,83,75);box(164,247,79,72);
+  set(1);
+  path('M0 218Q90 121 224 208T495 227Q578 178 747 220L820 202V412H0Z');
+  water(313,1,'p');
+  for(let x of [387,493,681])line('M'+x+' 276l23 -5 33 9','p',3);
+  set(2);
+  path('M-20 323L120 297L193 314L302 291L331 338L438 394L414 437L511 491L470 506L641 610H-20Z');
+  path('M107 368L156 195H247L295 374Z','p',2,9);line('M154 278L261 255','p',4);
+  path('M145 248L248 229L260 275L132 304Z');
+  path('M202 208L220 208L233 350L212 356Z',2,'n',1,.2);
+  box(138,187,126,19);box(151,124,101,13);box(155,124,9,66);box(237,124,9,66);box(195,126,7,73);
+  path('M125 125L201 78L278 125Z');line('M201 74V51',2,5);oval(201,48,7);
+  path('M171 381V333Q171 303 202 303Q229 303 229 333V381Z');oval(193,337,4,4,0,'p');
+  line('M139 190V166H266V190M162 368H90V340H22',2,5);
+  for(let i=0;i<10;i++)line('M'+(i*33-20)+' '+(479+i*10)+'l61 -40','p',5);
+  for(let [x,y,s] of [[444,119,1.3],[494,63,.68],[353,78,.85],[714,263,.7]]){
+    place(x,y,-6,s,()=>path('M-41 -18Q-9 -20 0 0Q11 -21 43 -20Q14 -11 1 12Q-15 -12 -41 -18Z'))
+  }
+  path('M596 393H722L696 417H629Z');line('M651 395V323',2,5);path('M644 324L644 381H600Z','p')
+ }
+ function bloom(){
+  set(0);oval(399,299,260,264);
+  for(let k=0;k<22;k++){
+   const x=k*141%819,y=(k*183+47)%590;place(x,y,13,1,()=>path('M-16 1Q-4 -1 0 -21Q3 -1 16 1Q1 3 0 20Q-3 1 -16 1Z'))
+  }
+  set(1);for(let [x,y,r,s] of [[315,418,-168,1.8],[207,361,-113,1.7],[365,377,129,1.4],[292,309,199,1.1],[411,366,36,1.95],[511,301,-15,1.65],[594,292,6,1.5],[561,311,-82,1.34],[526,473,16,1.5],[418,534,166,1.7],[669,371,-21,.97],[283,140,207,1.24]])leaf(x,y,r,s);
+  set(2);path('M226 629Q246 487 388 392L391 370Q274 416 111 499L84 491L278 373L232 280L245 274L312 354L391 330L463 332Q665 253 713 31L724 18Q707 236 594 307L760 292L776 301L563 329L448 380Q303 502 270 628Z');
+  line('M238 283Q173 161 124 85M478 371Q543 424 632 468M361 367Q251 186 267 54',2,7);
+  for(const v of [[139,487,172,1.04],[219,388,-132,1.4],[609,305,-6,1.18],[688,135,199,.8],[621,476,-21,1],[370,397,53,1.33]])leaf(...v);
+  for(let [x,y,rot,s] of [[394,365,-4,1.17],[633,269,21,.56],[236,288,-43,.67]]){
+   place(x,y,rot,s,()=>{
+    for(const [a,w] of [[-28,.95],[23,.96],[0,1.12],[59,.72],[-64,.74],[15,.63]]){
+     place(0,0,a,w,()=>{
+      path('M0 0C-30 -45 -109 -122 -22 -222Q72 -142 40 -82L0 0Z','p',2,3.8);
+      for(let i=0;i<6;i++)line('M0 -10Q'+(i*16-41)+' -106 '+(i*12-41)+' '+(-122-i%3*18),2,1.65,.66)
+     })
+    }
+    oval(-4,-57,16,29,-14);
+    line('M-10 -51l21 -9M-12 -45l19 -8','p',2);
+    path('M-6 0Q-80 -19 -80 -110Q3 -103 13 -25Q39 -86 104 -84Q85 -7 -6 0Z','p',2,4);
+    for(let k=0;k<4;k++)line('M-3 -6Q-54 -45 -'+(44+k*8)+' -84',2,1.8)
+   })
+  }
+ }
+ function market(){
+  set(0);box(49,37,710,142);
+  for(let j=0;j<3;j++)for(let i=0;i<5;i++){
+   if(j>1)continue;const x=82+i*144,y=526-j*84;oval(x,y,54,42,i%2?9:-12);line('M'+(x-35)+' '+(y-8)+'q4 -12 15 -13','p',4)
+  }
+  set(1);box(84,187,642,204);
+  for(let x=84;x<715;x+=75)box(x,194,7,199,'p');
+  for(let i=0;i<8;i++){
+   let x=84+i*96;
+   path('M'+x+' 35h48l-3 122q-5 49 -49 15Z','p');
+   line('M'+(x+12)+' 46l-3 101',1,3)
+  }
+  for(const x of [136,246,501,621]){
+   line('M'+x+' 145v76',1,6);
+   place(x,223,-8,.55,()=>path('M-50 0L-16 -35H20L52 0Q-2 54 -50 0Z','p'))
+  }
+  for(let i=0;i<5;i++)for(let j=0;j<2;j++){
+   const x=82+i*144,y=414+j*84;
+   place(x,y,i*21-15,.9,()=>path('M-33 0L-8 -6L-15 -24L0 -6L29 -21L14 -3L31 5L7 9L-4 22L-7 6Z'))
+  }
+  for(let x of [163,466,727])for(let a of [-57,-25,-7,30])leaf(x,365,-83+a,.68);
+  set(2);box(0,20,800,38);box(29,40,21,466);box(749,40,21,484);box(35,351,712,29);
+  for(let i=0;i<9;i++){line('M'+(14+i*96)+' 152q45 68 92 0',2,5)}
+  for(let k=0;k<3;k++){
+   const x=19+k*272;
+   box(x,560,239,28);box(x,470,239,18);box(x,391,239,14);box(x,395,18,190);box(x+223,394,19,187);
+   for(let j=0;j<5;j++)line('M'+(x+j*47+7)+' 576h27','p',2);
+   place(x+117,333,k%2?7:-5,1,()=>{
+    box(-48,-44,96,69,2,5);box(-41,-38,82,54,'p',3);line('M-23 -22h24l-16 29M18 -23v29M26 -23h9',2,5)
+   })
+  }
+  for(let x of [315,368]){line('M'+x+' 191v69',2,3);oval(x,247,15,21,7,'p');line('M'+x+' 244l5 15',2,3)}
+ }
+ function sail(){
+  set(0);oval(595,190,158);path('M107 410L323 39L294 396ZM525 378L590 213L652 381Z');
+  for(let i=0;i<6;i++)line('M'+(133+i*28)+' 394L305 '+(95+i*44),'p',2);
+  set(1);path('M33 367L95 275L165 319L238 317L310 250L430 285L481 303L545 264L713 339L814 280V438H-11Z');
+  water(402,1,'p');
+  path('M333 62Q444 172 477 372L327 361Z','p');
+  line('M345 93Q423 188 451 346','p',9);
+  for(let i=0;i<6;i++)line('M344 '+(214+i*21)+'l'+(45+i*10)+' 8',1,3);
+  set(2);path('M-8 358Q59 265 140 306L191 366L291 390H-4ZM688 376L740 305L778 310L810 285V376Z');
+  path('M66 389L477 367L419 434L183 450Z');
+  line('M322 26L306 413M68 393L319 34L478 371M85 410L466 387',2,6);
+  path('M325 34l69 17 -70 24Z');
+  for(let i=0;i<8;i++)oval(166+i*30,411-i*2,5,5,0,'p');
+  path('M520 380L699 371L673 404L543 408Z');line('M602 198L592 386L696 370Z',2,4);
+  path('M603 227L612 360L684 358Z','p',2,4);
+  for(let i=0;i<8;i++)line('M'+(187+i*76%120)+' '+(451+i*15)+'h'+(183-i*13),2,7-i*.5);
+  for(const [x,y,z] of [[447,110,1.03],[493,61,.8],[86,201,.74],[139,96,1.34],[208,125,.51]]){
+   place(x,y,-10,z,()=>path('M-31 -19Q-4 -14 1 2Q15 -22 41 -20Q19 -11 0 15Q-11 -4 -31 -19Z'))
+  }
+ }
+ const draw={P01:citrus,P02:tram,P03:keeper,P04:bloom,P05:market,P06:sail}[project.code];
+ if(!draw)throw Error('unknown print');
+ draw();
+ return stack
+}
+if(typeof module!=='undefined'&&module.exports)module.exports=printBlocks;
+
+function editionBook(C,blocks){
+ 'use strict';
+ const all=C.projects.map(p=>p.code),find=code=>C.projects.find(p=>p.code===code);
+ const fresh=()=>({show:[true,true,true],offset:[0,0,0]});
+ const make=()=>({series:'all',year:0,order:'new',picks:[],plates:Object.fromEntries(all.map(x=>[x,fresh()]))});
+ function filter(s){
+  const list=C.projects.filter(p=>(s.series==='all'||p.group===s.series)&&(!s.year||p.year===s.year));
+  if(s.order==='old')list.sort((a,b)=>a.year-b.year||a.code.localeCompare(b.code));
+  return list.map(p=>p.code)
+ }
+ function choose(s,id){
+  if(!find(id))throw Error('unknown work');
+  const i=s.picks.indexOf(id);
+  if(i>=0){s.picks.splice(i,1);return 'remove'}
+  if(s.picks.length>=3)return 'limit';
+  s.picks.push(id);return 'add'
+ }
+ function move(s,id,dir){
+  if(dir!==1&&dir!==-1)throw Error('direction');
+  const i=s.picks.indexOf(id),j=i+dir;if(i<0||j<0||j>=s.picks.length)return false;
+  [s.picks[i],s.picks[j]]=[s.picks[j],s.picks[i]];return true
+ }
+ function edit(s,id,k,action,v){
+  if(!find(id)||![0,1,2].includes(k))throw Error('plate');
+  let r=s.plates[id];
+  if(action==='reset'){s.plates[id]=fresh();return true}
+  if(action==='toggle'){
+   if(r.show[k]&&r.show.filter(Boolean).length===1)return false;
+   r.show[k]=!r.show[k]
+  }else if(action==='solo')r.show=r.show.map((_,i)=>k===i);
+  else if(action==='shift'&&Number.isInteger(v)&&v>=-12&&v<=12)r.offset[k]=v;
+  else throw Error('plate operation');
+  return true
+ }
+ function adjacent(list,code,d){
+  const i=list.indexOf(code);if(i<0||![-1,1].includes(d))throw Error('range');
+  return list[(i+d+list.length)%list.length]
+ }
+ const cache=new Map();
+ function svg(code,plate=fresh()){
+  const p=find(code);if(!p)throw Error('work');
+  if(!cache.has(code))cache.set(code,blocks(p));
+  const body=cache.get(code).map((z,i)=>plate.show[i]?'<g data-plate="'+(i+1)+'" transform="translate('+plate.offset[i]+' 0)">'+z+'</g>':'').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" stroke-linecap="round" stroke-linejoin="round"><rect width="800" height="600" fill="#f8edcf"/>'+body+'</svg>'
+ }
+ function uri(markup){return 'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(markup)}
+ const escape=t=>String(t).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+ function folio(s,en){
+  const l=+en;
+  if(!s.picks.length||s.picks.length>3||new Set(s.picks).size!==s.picks.length)throw Error('pick 1–3 prints');
+  let title=escape(C.artist[l])+(en?' / Selected prints':' / 版画选集');
+  const items=s.picks.map((id,i)=>{
+   const p=find(id),n=escape(p.title[l]);
+   return '<article data-code="'+id+'"><p>0'+(i+1)+' / 0'+s.picks.length+'　 '+id+'　 '+p.year+'</p>'+
+    '<img width="800" height="600" src="'+uri(svg(id))+'" alt="'+n+'"><h2>'+n+'</h2><p>'+escape(p.kind[l])+'　 '+p.w+' × '+p.h+' mm　 '+(en?'Edition of ':'印量 ')+p.edition+'</p><p>'+escape(p.note[l])+'</p></article>'
+  }).join('\n');
+  return '<!doctype html><html lang="'+(en?'en':'zh-CN')+'"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+title+'</title>'+
+   '<style>body{margin:2rem auto;max-width:720px;background:#fffaf0;color:#213344;font:17px/1.6 system-ui;padding:0 5%}img{display:block;width:100%;height:auto}article{border-top:1px solid;padding:12px 0 30px;break-inside:avoid}h2{margin:10px 0}p{margin:7px 0}h1{font:600 28px serif}</style></head><body><h1>'+title+'</h1><p>'+(en?'Fictional studio • Original edition views':'虚构工作室 · 原版图录')+'</p>'+items+'</body></html>'
+ }
+ return {make,find,all,filter,choose,move,edit,adjacent,svg,uri,folio}
+}
+if(typeof module!=='undefined'&&module.exports)module.exports=editionBook;
+
+function mountPrints(C){
+ 'use strict';
+ const E=editionBook(C,printBlocks),s=E.make(),$=id=>document.getElementById(id);
+ const dict=[...document.querySelectorAll('[data-en]')].map(el=>[el,el.textContent,el.dataset.en]);
+ let en=0,active='P01',walk=E.all,warning='',timer;
+ const T=(a,b)=>en?b:a,html=(id,value)=>$(id).innerHTML=value,text=(id,value)=>$(id).textContent=value;
+ const title=p=>p.title[en],series=p=>C.series.find(a=>a[0]===p.group)[en+1];
+ const src=k=>E.uri(E.svg(k)),units=p=>p.w+' × '+p.h+' mm';
+ const plus=k=>s.picks.includes(k)?'✓':'+';
+ const action=k=>s.picks.includes(k)?T('移出选集','Remove'):T('加入选集','Add to folio');
+ const warnings=()=>({
+  limit:T('选集已满，先移出一件再添加。','Folio full. Remove a print to add another.'),
+  last:T('至少保留一层油墨。','Keep at least one plate visible.'),
+  add:T('已加入选集。','Added to folio.'),
+  remove:T('已从选集移出。','Removed from folio.')
+ });
+ function list(){
+  const ids=E.filter(s);
+  text('count',String(ids.length).padStart(2,'0')+' / 06');
+  html('categories',[['all','全部','All'],...C.series].map(([id,zh,us])=>'<button data-category="'+id+'" aria-pressed="'+(s.series===id)+'">'+T(zh,us)+'</button>').join(''));
+  $('year').value=String(s.year);$('sort').value=s.order;
+  $('blank').hidden=!!ids.length;
+  html('tiles',ids.map(id=>{
+   const p=E.find(id),name=title(p);
+   return '<article data-id="'+id+'"><button class="art" data-open="'+id+'"><span class="picture"><img src="'+src(id)+'" alt="'+name+'"></span></button>'+
+   '<div class="cardLine"><button data-open="'+id+'"><b>'+name+'</b><span class="meta">'+p.year+'　/　'+series(p)+'</span></button>'+
+   '<button class="arr" data-pick="'+id+'" aria-label="'+action(id)+' '+name+'" aria-pressed="'+s.picks.includes(id)+'">'+plus(id)+'</button></div></article>'
+  }).join(''));
+  sync()
+ }
+ function sync(){
+  text('total',s.picks.length+'/3');
+  for(const b of document.querySelectorAll('[data-pick]')){
+   const id=b.dataset.pick;b.textContent=plus(id);b.setAttribute('aria-pressed',String(s.picks.includes(id)));b.setAttribute('aria-label',action(id)+' '+title(E.find(id)))
+  }
+  text('pick',plus(active)+' '+action(active));
+  text('fromView',T('整理选集','Edit folio')+' ('+s.picks.length+')');
+  $('save').disabled=!s.picks.length
+ }
+ function layer(){
+  const r=s.plates[active],n=r.show.filter(Boolean).length;
+  html('focusArt',E.svg(active,r));
+  $('focusArt').setAttribute('role','img');$('focusArt').setAttribute('aria-label',title(E.find(active)));
+  text('state',n+' / 3　'+(r.offset.some(Boolean)?T('错位试印','Shifted proof'):n===3?T('原版','Original'):T('分色','Separation')));
+  for(let i=0;i<3;i++){
+   const b=$('ink'+i),input=$('shift'+i);
+   b.setAttribute('aria-pressed',String(r.show[i]));
+   input.value=String(r.offset[i]);input.disabled=!r.show[i];
+   text('mark'+i,(r.offset[i]>0?'+':'')+r.offset[i])
+  }
+  text('note',warnings()[warning]||'')
+ }
+ function sheet(){
+  const p=E.find(active);
+  text('num',(walk.indexOf(active)+1)+' / '+walk.length);
+  $('prev').disabled=$('next').disabled=walk.length<2;
+  $('prev').setAttribute('aria-label',T('上一件','Previous'));$('next').setAttribute('aria-label',T('下一件','Next'));
+  text('title',title(p));text('eyebrow',p.code+'　/　'+series(p)+'　/　'+p.year);
+  text('info',p.kind[en]+'　·　'+T('印量 ','Edition of ')+p.edition);
+  text('story',p.note[en]);text('method',p.method[en]);text('paperSize',units(p));
+  html('inks',p.inks.map((c,i)=>{
+   const ink=p.names[i][en];
+   return '<div class="plate" style="--tone:'+c+'"><button class="inkName" id="ink'+i+'" data-toggle="'+i+'"><i></i>'+ink+'</button>'+
+    '<button class="solo" data-solo="'+i+'" aria-label="'+T('单看 ','Isolate ')+ink+'">'+T('单看','Solo')+'</button>'+
+    '<input type="range" min="-12" max="12" step="1" aria-label="'+ink+T(' 水平错位',' horizontal shift')+'" data-shift="'+i+'" id="shift'+i+'">'+
+    '<output for="shift'+i+'" id="mark'+i+'"></output></div>'
+  }).join(''));
+  layer();sync()
+ }
+ function bag(){
+  html('bagList',s.picks.length?s.picks.map((id,i)=>{
+   const p=E.find(id);
+   return '<div class="bagItem" data-item="'+id+'"><img src="'+src(id)+'" alt=""><div><p class="type">0'+(i+1)+'　'+p.year+'</p><h3>'+title(p)+'</h3></div>'+
+    '<div class="tools">'+[['up','↑',T('向前','Earlier'),!i],['down','↓',T('向后','Later'),i===s.picks.length-1],['drop','×',T('移除','Remove'),false]].map(([k,ch,tag,stop])=>'<button class="arr" data-'+k+'="'+id+'" aria-label="'+tag+' '+title(p)+'" '+(stop?'disabled':'')+'>'+ch+'</button>').join('')+'</div></div>'
+  }).join(''):'<p class="empty">'+T('在作品旁点 +，把喜欢的版画放进来。','Use + beside a print to start your folio.')+'</p>');
+  sync()
+ }
+ function setLanguage(){
+  document.documentElement.lang=en?'en':'zh-CN';
+  for(const [el,zh,us] of dict)el.textContent=T(zh,us);
+  for(const key of ['lang','langView','langBag'])text(key,T('EN','中文'));
+  text('bio',C.bio[en]);const lead=E.find('P01');
+  text('leadTitle','P01　/　'+title(lead)+'　2026');
+  $('front').setAttribute('aria-label',title(lead));
+  for(const b of document.querySelectorAll('.close'))b.setAttribute('aria-label',T('关闭','Close'));
+  list();if($('view').open)sheet();if($('bag').open)bag()
+ }
+ function show(id,fromAll=false){
+  walk=fromAll?E.all:E.filter(s);active=id;warning='';
+  sheet();$('view').showModal();$('view').scrollTop=0
+ }
+ function browse(d){
+  if(walk.length<2)return;
+  active=E.adjacent(walk,active,d);warning='';sheet();$('view').scrollTop=0
+ }
+ function tray(){
+  $('snack').hidden=true;bag();$('bag').showModal();$('bag').scrollTop=0
+ }
+ function choose(id){
+  warning=E.choose(s,id);sync();
+  if($('view').open)text('note',warnings()[warning]);
+  else{
+   clearTimeout(timer);text('snack',warnings()[warning]);$('snack').hidden=false;
+   timer=setTimeout(()=>{$('snack').hidden=true},2700)
+  }
+ }
+ $('front').onclick=$('peek').onclick=()=>show('P01',true);
+ $('year').onchange=e=>{s.year=Number(e.target.value);list()};
+ $('sort').onchange=e=>{s.order=e.target.value;list()};
+ $('clear').onclick=()=>{s.year=0;s.series='all';s.order='new';list();$('categories').querySelector('button').focus({preventScroll:true})};
+ for(const id of ['lang','langBag','langView'])$(id).onclick=()=>{en=1-en;$('snack').hidden=true;setLanguage()};
+ $('prev').onclick=()=>browse(-1);$('next').onclick=()=>browse(1);
+ $('view').addEventListener('keydown',e=>{
+  if($('bag').open||e.target.matches('input')||e.metaKey||e.altKey||e.ctrlKey)return;
+  if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();browse(e.key==='ArrowLeft'?-1:1)}
+ });
+ $('restore').onclick=()=>{E.edit(s,active,0,'reset');warning='';layer()};
+ $('inks').oninput=e=>{if(e.target.dataset.shift!==undefined){E.edit(s,active,+e.target.dataset.shift,'shift',e.target.valueAsNumber);warning='';layer()}};
+ $('pick').onclick=()=>choose(active);$('openBag').onclick=$('fromView').onclick=tray;
+ $('save').onclick=()=>{
+  if(!s.picks.length)return;
+  const a=document.createElement('a'),href=URL.createObjectURL(new Blob([E.folio(s,en)],{type:'text/html;charset=utf-8'}));
+  a.href=href;a.download='mu-jie-'+s.picks.join('-')+'.html';a.click();setTimeout(()=>URL.revokeObjectURL(href),1500)
+ };
+ document.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  const d=b.dataset;
+  if(d.open)show(d.open);
+  if(d.pick)choose(d.pick);
+  if(d.category){
+   s.series=d.category;list();document.querySelector('[data-category="'+d.category+'"]').focus({preventScroll:true})
+  }
+  if(d.close){
+   $(d.close).close();
+   if(d.close==='bag'&&$('view').open){warning='';text('note','')}
+  }
+  if(d.solo!==undefined||d.toggle!==undefined){
+   const action=d.solo!==undefined?'solo':'toggle';
+   warning=E.edit(s,active,Number(d[action]),action)?'':'last';layer()
+  }
+  const id=d.up||d.down||d.drop;
+  if(id){
+   if(d.drop)E.choose(s,id);else E.move(s,id,d.up?-1:1);
+   bag();const target=d.drop?$('bagList').querySelector('[data-drop]'):$('bagList').querySelector('[data-item="'+id+'"] button:not(:disabled)');
+   (target||$('langBag')).focus({preventScroll:true})
+  }
+ });
+ $('bag').addEventListener('close',()=>{warning='';text('note','');sync()});
+ html('lead','<img src="'+src('P01')+'" alt="">');setLanguage()
+}
+
+mountPrints({"artist":["木芥","Mu Jie"],"bio":["我用三种油墨记录城市和海边的一天。先在现场画小稿，再把形状分到三块版上。印刷时错开半毫米，叶缘和浪尖会多出一条很亮的细线。","I record city streets and stretches of coast in three inks. Each print starts as a small field sketch. I separate the shapes onto three plates, shifting a plate by half a millimetre to catch a little light along a leaf or a wave."],"series":[["field","花与飞鸟","Field studies"],["town","街巷一日","City hours"],["page","纸上航线","Sea books"]],"years":[2026,2025,2024],"projects":[{"code":"P01","group":"field","year":2026,"title":["橘树上的访客","Citrus Visitor"],"kind":["三色孔版画","Three-colour stencil print"],"edition":48,"w":320,"h":240,"inks":["#ef6a24","#22867a","#1a3850"],"names":[["柑橘","Tangerine"],["松绿","Pine"],["深靛","Indigo"]],"note":["橘子快熟时，阳台边常来一只白颊小鸟。我先刻出枝条留下的斜线，再把一圈橘色果实印在它周围。","A white-cheeked bird came to the balcony as the fruit ripened. I cut the slope of its perch first, then printed a ring of oranges around it."],"method":["羽毛沿着翅膀排成短弧，白颊和眼睛的高光都留出纸色。","Short curves follow the wing. The cheek and the glint in the eye are the colour of unprinted paper."]},{"code":"P02","group":"town","year":2026,"title":["正午电车","The Noon Tram"],"kind":["街景海报","Street poster"],"edition":30,"w":400,"h":300,"inks":["#f15435","#4a95b2","#182b51"],"names":[["番茄","Tomato"],["晴蓝","Sky"],["群青","Ultramarine"]],"note":["从坡顶看下去，海、屋顶和车窗挨得很近。红车刚转过弯，我记住了车头上那束正午的反光。","From the hill, sea and rooftops sit close to the tram windows. I kept the flash of noon light on the front of the car as it rounded the bend."],"method":["正面车窗用深版，海面和玻璃留在蓝版。拉开红版一点，旧车身的棱角会更加明显。","The deep plate carries the windscreen. Sea and glass share the blue layer. A small red shift draws out the edges of the old car."]},{"code":"P03","group":"page","year":2025,"title":["守灯人的信","The Keeper’s Letter"],"kind":["折页书封面","Foldout cover"],"edition":80,"w":280,"h":210,"inks":["#f6b447","#397395","#202b49"],"names":[["灯黄","Beacon"],["海湾","Bay"],["夜蓝","Night"]],"note":["为一本虚构的海岸通信集做折页封面。夜里从渡船回头看，灯塔只剩下一道有方向的亮光。","A foldout for an imagined collection of coastal letters. From the ferry at night the lighthouse was a single sweep of light."],"method":["灯束用纸白刻出边缘，海面短线随距离改变粗细。","A paper edge frames the beam. Short sea marks vary in weight across the water."]},{"code":"P04","group":"field","year":2025,"title":["傍晚的玉兰","Magnolia at Dusk"],"kind":["植物观察印张","Botanical plate"],"edition":36,"w":360,"h":270,"inks":["#e79391","#6e9465","#253e36"],"names":[["花粉","Blush"],["鼠尾草","Sage"],["墨绿","Evergreen"]],"note":["在同一扇窗前画了三天，花瓣从合拢到翻开。最后选的是天色刚暗、花的轮廓最清楚的一张。","Three days of drawings at one window, from folded buds to open petals. I chose the moment when dusk made the outline clearest."],"method":["圆形的粉版用来衬出花瓣，细线从花托向外生长。外轮廓由纸白和周围的深绿共同留下。","A pink disk sets off the flowers. Fine veins run out from the base. The outline is held by white paper and dark green."]},{"code":"P05","group":"town","year":2024,"title":["雨后菜场","Market After Rain"],"kind":["街巷小志插页","Zine insert"],"edition":64,"w":240,"h":180,"inks":["#e25733","#407e61","#2c3540"],"names":[["辣椒","Chilli"],["罗勒","Basil"],["炭灰","Charcoal"]],"note":["雨停之后，摊主把棚子掀起来。第一排的菜筐见了光，番茄的红和棚布上的条纹正好排在一起。","After the shower the vendors rolled up the awning. Light reached the first row of produce and the tomatoes lined up with the stripes."],"method":["棚布和水果使用同一块暖色版，深色线只压住货架和木箱的边。","Awning and fruit use one warm plate. The dark ink anchors the shelves and edges of the crates."]},{"code":"P06","group":"page","year":2024,"title":["迎风出港","Out on the Wind"],"kind":["航海笔记扉页","Journal frontispiece"],"edition":56,"w":300,"h":225,"inks":["#ed7044","#278a9c","#243861"],"names":[["珊瑚","Coral"],["碧海","Lagoon"],["暮蓝","Twilight"]],"note":["给一本航海手记画的扉页。船帆一面朝阳，一面背光。两组三角形之间留出足够宽的海面，让翻页时风还能进来。","A frontispiece for a sailing journal. One sail catches the sun, the other turns away. I left enough sea between the triangles for the eye to travel."],"method":["斜帆与水平波纹保持两个方向，浪花留白。单开蓝绿版可以看到水面的节奏。","The sails lean against horizontal wave marks. White flecks are reserved paper. Isolate the teal plate to see the rhythm of the water."]}]});
+})();</script>
+</body></html>
